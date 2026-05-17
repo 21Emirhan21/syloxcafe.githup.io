@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primary: #100c0a;
+    --accent: #d4a373;
+    --text-muted: #777;
+    --light-bg: #f9f9f9;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--primary);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 6rem 2rem;
+}
+
+.flex-split {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 8%;
+    background: rgba(16, 12, 10, 0.95);
+    backdrop-filter: blur(10px);
+    color: white;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo img {
+    height: 55px;
+    width: auto;
+    display: block;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 2rem;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+.hero {
+    height: 100vh;
+    background: var(--light-bg);
+}
+
+.hero-split {
+    display: flex;
+    height: 100%;
+}
+
+.hero-image-side {
+    flex: 1.2;
+    overflow: hidden;
+}
+
+.main-hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-content-side {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+}
+
+.hero-text {
+    padding: 0 10%;
+}
+
+.hero-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.hero-text p {
+    margin-bottom: 2rem;
+    color: var(--text-muted);
+}
+
+.btn-outline {
+    display: inline-block;
+    padding: 1rem 2rem;
+    border: 2px solid var(--primary);
+    color: var(--primary);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.btn-outline:hover {
+    background: var(--primary);
+    color: white;
+}
+
+.about {
+    background: white;
+}
+
+.sub-title {
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.about h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    margin-bottom: 2rem;
+}
+
+.about-text p {
+    margin-bottom: 1.5rem;
+    color: var(--text-muted);
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 4px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+    object-fit: cover;
+}
+
+.menu {
+    background: var(--light-bg);
+}
+
+.menu-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.menu-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+}
+
+.menu-grid-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem 5rem;
+}
+
+.menu-item-row {
+    display: flex;
+    align-items: baseline;
+    font-size: 1.05rem;
+    transition: 0.3s;
+    margin-bottom: 1rem;
+}
+
+.dots {
+    flex: 1;
+    border-bottom: 1px dotted #ccc;
+    margin: 0 10px;
+}
+
+.price {
+    font-weight: 600;
+    color: var(--accent);
+    min-width: 80px;
+    text-align: right;
+}
+
+.contact {
+    background: var(--primary);
+    color: white;
+}
+
+.contact h2 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 2rem;
+    color: var(--accent);
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.info-item i {
+    margin-right: 1rem;
+    color: var(--accent);
+}
+
+.contact-map {
+    flex: 1;
+    height: 300px;
+    background: #222;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: #0a0807;
+    color: #555;
+}
+
+@media (max-width: 992px) {
+
+    .flex-split,
+    .hero-split {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image-side {
+        height: 40vh;
+        width: 100%;
+    }
+
+    .menu-grid-list {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+
+    .logo img {
+        height: 45px;
+    }
+}
